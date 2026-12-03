@@ -14,3 +14,6 @@ Telegram bot for creating Google Calendar events from text messages.
 ## Stack
 - Google Apps Script
 - Telegram Bot API
+
+## Language:
+Ukrainian
