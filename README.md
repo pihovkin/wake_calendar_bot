@@ -17,3 +17,6 @@ Telegram bot for creating Google Calendar events from text messages.
 
 ## Language:
 Ukrainian
+
+## Author:
+Denys Pikhovkin
